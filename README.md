@@ -1,5 +1,4 @@
 # 인공지능 업스킬링 6주차 실습 가이드
-<!doctype html>
 <html lang="ko">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>인공지능 업스킬링 · 6회차 실습 가이드</title>
@@ -137,10 +136,6 @@ footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);color:v
 <div class="toolbar"><div class="toolbar-inner"><nav class="jump" aria-label="바로가기"><a href="#s0">0 시작하기</a><a href="#s1">1 데이터 분석</a><a href="#p1">실습 1 가계부</a><a href="#p2">실습 2 공개 데이터</a><a href="#p3">실습 3 지하철</a><a href="#s2">2 6주 돌아보기</a><a href="#s3">3 AI 윤리</a><a href="#s4">종합 실습</a></nav>
 <div class="sizer"><span>글자</span><button type="button" id="smaller" aria-label="글자 작게">－</button><button type="button" id="bigger" aria-label="글자 크게">＋</button></div>
 </div></div>
-<div class="wrap"><header class="masthead"><p class="eyebrow">교육 프로그램 · 6회차 (마지막 시간)</p><h1>AI와 일상, AI와 업무</h1>
-<p class="lede">오늘 쓸 프롬프트가 순서대로 담겨 있습니다. <strong>복사하기 버튼</strong>을 누르면 문장이 복사됩니다. 그대로 붙여 넣어 실습하고, <span class="ph">[노란 칸]</span>은 내 내용으로 바꿔 보세요.</p></header>
-<section id="s0"><div class="sec-head"><span class="sec-num">0</span><h2>시작하기</h2></div><p class="sec-note">프롬프트 쓰는 방법과 오늘 수업의 순서입니다.</p>
-<div class="card"><h3>프롬프트 쓰는 순서</h3><ol class="steps"><li><span><b>복사하기</b> 버튼을 누릅니다.</span></li><li><span>AI 대화창을 누르고 <b>Ctrl + V</b>로 붙여 넣습니다.</span></li><li><span><b>[노란 칸]</b>이 있으면 내 내용으로 바꾸고 대괄호도 지웁니다. 그대로 실습할 때는 예시를 사용해도 됩니다.</span></li><li><span><b>엔터</b>를 누르고 AI의 답을 기다립니다.</span></li></ol><div class="note"><b>TIP</b><p>타자가 힘들 때는 대화창의 마이크 모양 버튼을 눌러 말로 입력해 보세요.</p></div></div>
 <div class="card"><h3>오늘의 순서</h3><ol class="steps"><li><span><b>AI를 활용한 데이터 분석</b> — 가계부 · 공개 데이터 · 서울 지하철</span></li><li><span><b>6주, 배운 것을 한눈에</b> — 1~6주 다시 보기</span></li><li><span><b>나를 위한 AI 윤리</b> — 의심하기 · 확인하기 · 지키기</span></li><li><span><b>종합 실습</b> — AI 안전 지킴이 캠페인 만들기</span></li></ol></div>
 <div class="card"><h3>수업 준비</h3><ol class="steps"><li><span>크롬에서 <b>구글 계정</b>에 로그인합니다.</span></li><li><span>Gemini를 열어 새 채팅을 시작합니다.</span></li><li><span>실습 1과 3에 쓰는 엑셀 파일은 강사가 안내한 실습 사이트에서 내려받습니다.</span></li></ol><div class="quick-links"><a href="https://gemini.google.com/" target="_blank" rel="noopener noreferrer">Gemini 열기 ↗</a><a href="https://bit.ly/업스킬링2" target="_blank" rel="noopener noreferrer">실습 사이트 ↗</a></div></div>
 </section>
